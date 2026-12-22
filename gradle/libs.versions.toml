@@ -15,7 +15,7 @@
 [versions]
 kotlin = "2.5.0"
 okhttp = "5.5.1"
-protobuf = "4.36.2"
+protobuf = "4.37.1"
 kotlinx-serialization = "1.13.0"
 autoService = "1.1.1"
 incap = "1.0.0"
@@ -32,10 +32,10 @@ kotlin-gradlePlugin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", ve
 kotlin-serializationPlugin = { module = "org.jetbrains.kotlin:kotlin-serialization", version.ref = "kotlin" }
 
 errorpronePlugin = "net.ltgt.gradle:gradle-errorprone-plugin:5.2.0"
-errorproneCore = "com.google.errorprone:error_prone_core:2.53.0"
+errorproneCore = "com.google.errorprone:error_prone_core:2.54.0"
 
 animalSnifferPlugin = "ru.vyarus:gradle-animalsniffer-plugin:2.0.1"
-animalSnifferAnnotations = { module = "org.codehaus.mojo:animal-sniffer-annotations", version = "1.29.2" }
+animalSnifferAnnotations = { module = "org.codehaus.mojo:animal-sniffer-annotations", version = "1.30.0" }
 
 protobufPlugin = "com.google.protobuf:protobuf-gradle-plugin:0.10.1"
 protobuf = { module = "com.google.protobuf:protobuf-java", version.ref = "protobuf" }
